@@ -1,0 +1,1 @@
+php artisan vendor:publish --tag=sanctum-migrations   // this command important for sanctum access token
